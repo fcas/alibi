@@ -58,7 +58,7 @@ if __name__ == '__main__':
               'scipy>=1.1.0, <2.0.0',
               'matplotlib>=3.0.0, <4.0.0',
               'typing-extensions>=3.7.4.3',
-              'dill>=0.3.0, <0.4.0',
+              'dill>=0.3.0, <0.5.0',
               'transformers>=4.7.0, <5.0.0',
               'tqdm>=4.28.1, <5.0.0',
           ],
